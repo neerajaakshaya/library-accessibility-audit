@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AccessLib India — Mobile Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="30a9a24906628b60===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'focus-ring': '#0056B3',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0F2942',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#19324B',
+        'light-on-primary-container': '#E9F1FF',
+        'light-secondary': '#0056B3',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E2FF',
+        'light-on-secondary-container': '#001A40',
+        'light-tertiary': '#314863',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E9F1FF',
+        'light-on-tertiary-container': '#011D35',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#E0E3E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#5B5F65',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#0F2942',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#B0C9E8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B0C9E8',
+        'dark-on-primary': '#011D35',
+        'dark-primary-container': '#19324B',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#ACC7FF',
+        'dark-on-secondary': '#002F67',
+        'dark-secondary-container': '#004491',
+        'dark-on-secondary-container': '#D7E2FF',
+        'dark-tertiary': '#95ADCC',
+        'dark-on-tertiary': '#011D35',
+        'dark-tertiary-container': '#314863',
+        'dark-on-tertiary-container': '#E9F1FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#272A2C',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#191C1E',
+        'dark-inverse-primary': '#0F2942',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-gutter-sm focus:left-gutter-sm focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded focus:bg-light-primary focus:text-light-on-primary focus:font-label focus:text-label-lg">
+    Skip to main content
+  </a>
+
+  <div class="min-h-screen flex flex-col bg-light-surface">
+    <!-- Mobile Header -->
+    <header class="bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" id="m-open-drawer-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-light-primary-container text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+        </button>
+        <div>
+          <h1 class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">AccessLib India</h1>
+          <p class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Anna University Library</p>
+        </div>
+      </div>
+
+      <button type="button" aria-label="Add new book" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-light-secondary text-light-on-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add</span>
+      </button>
+    </header>
+
+    <main id="main-content" tabindex="-1" class="flex-1 p-gutter-md flex flex-col gap-gutter-md focus:outline-none">
+      <!-- Visible Label Search -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md">
+        <label for="mobile-search" class="font-label text-label-md text-light-on-surface block mb-gutter-xs">Search books or roll number</label>
+        <div class="relative">
+          <span class="material-symbols-outlined text-[20px] text-light-outline absolute left-gutter-md top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+          <input id="mobile-search" type="search" placeholder="Title, ISBN, or 2024CSE042" class="w-full min-h-[44px] pl-[44px] pr-gutter-md py-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-focus-ring focus:outline-none">
+        </div>
+      </div>
+
+      <!-- Mobile Tabs -->
+      <div role="tablist" aria-label="Mobile library views" class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-lowest p-gutter-xs rounded-md border border-light-outline-variant">
+        <button role="tab" id="m-tab-overview" aria-selected="true" aria-controls="m-panel-overview" tabindex="0" class="m-tab min-h-[44px] px-gutter-sm py-gutter-xs rounded bg-light-secondary text-light-on-secondary font-label text-label-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+          Overview
+        </button>
+        <button role="tab" id="m-tab-books" aria-selected="false" aria-controls="m-panel-books" tabindex="-1" class="m-tab min-h-[44px] px-gutter-sm py-gutter-xs rounded text-light-on-surface-variant font-label text-label-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+          Books &amp; Fines
+        </button>
+      </div>
+
+      <!-- Mobile Overview Panel -->
+      <div role="tabpanel" id="m-panel-overview" aria-labelledby="m-tab-overview" tabindex="0" class="flex flex-col gap-gutter-md">
+        <section aria-label="Key Library Metrics" class="grid grid-cols-1 gap-gutter-sm">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+            <div>
+              <h2 class="font-label text-label-md text-light-on-surface-variant">Total Books</h2>
+              <p class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">24,860</p>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary text-[28px]" aria-hidden="true">menu_book</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+            <div>
+              <h2 class="font-label text-label-md text-light-on-surface-variant">Registered Students</h2>
+              <p class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">4,312</p>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary text-[28px]" aria-hidden="true">school</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+            <div>
+              <h2 class="font-label text-label-md text-light-on-surface-variant">Books Borrowed</h2>
+              <p class="font-headline text-display-lg-mobile text-light-primary tabular-nums" data-design-text-token="display-lg-mobile">1,284</p>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary text-[28px]" aria-hidden="true">swap_horiz</span>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex items-center justify-between">
+            <div>
+              <h2 class="font-label text-label-md text-light-on-surface-variant">Overdue Returns</h2>
+              <p class="font-headline text-display-lg-mobile text-light-error tabular-nums" data-design-text-token="display-lg-mobile">18 <span class="font-body text-body-md text-light-on-surface-variant">(₹1,420)</span></p>
+            </div>
+            <span class="material-symbols-outlined text-light-error text-[28px]" aria-hidden="true">warning</span>
+          </article>
+        </section>
+
+        <!-- Recent Activity Cards -->
+        <section aria-labelledby="m-activity-heading" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+          <h2 id="m-activity-heading" class="font-title text-title-md text-light-primary">Recent Library Activity</h2>
+
+          <div class="p-gutter-sm rounded border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-md text-light-primary">Ananya Deshmukh</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                Returned
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">Introduction to Algorithms · 17-12-2026</p>
+          </div>
+
+          <div class="p-gutter-sm rounded border border-light-outline-variant flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-label text-label-md text-light-primary">Karthik Balasubramanian</span>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">warning</span>
+                Overdue · ₹120
+              </span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">Tirukkural (Bilingual) · Due 01-12-2026</p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Mobile Books & Fines Panel -->
+      <div role="tabpanel" id="m-panel-books" aria-labelledby="m-tab-books" tabindex="0" hidden class="flex flex-col gap-gutter-sm">
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBakICZcqYbs18hFFi5vRYIJublT1e8oAKY8t-twUkFQNWraMN3GCjW1I69S7pKAY2tmQdMgelvAuZhMHjVJngcKma6ostQ0SakOeV2b36oC0yqqikovogGvmXCSw6HxyWs56GDSDJ42YQN0hycInZYLrILNvhS_8h1pdcOfeJmtxpYmTJvaeL4Mj_GuxZ3eWTzd2fjzM1889um1RTHCUXlf1TTG1qv_DwA9uGFVCVEzAMwZaJDIInnvQ" alt="Cover of Introduction to Algorithms" class="w-[56px] h-[76px] object-cover rounded-sm border border-light-outline-variant shrink-0" data-stitch-original-src="5311fb01161d8c23===../../images/book_algorithms.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-label text-label-lg text-light-primary">Introduction to Algorithms</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Thomas H. Cormen · English</p>
+            <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">978-0262046305</p>
+            <div class="pt-gutter-xs">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                Available (4)
+              </span>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDK7BzBNnw5u2dh5rnPAnP421C9iL7OVvexviEnZ_AP7iVrpOnMd3nTnglyaEeu98tIsWbEg3BmQRRfrga6XPAmfK5Cy8oMxITzZYc4_JOrl7GqM09TbzflydxJo-PL7rD7apKaNTR3GdqIbqkMN4JyEHPZ4DTZTD5Lj7Sj6XOSyTsY2eyS9LtxkOsZq2Lphz7Plo91CbciqSBs8M3mH2G5W3pmnULa6ASTkks5nc3JLuJSgBQKaAbD8vPL0A" alt="Cover of Wings of Fire" class="w-[56px] h-[76px] object-cover rounded-sm border border-light-outline-variant shrink-0" data-stitch-original-src="ee681979fda330d8===../../images/book_wings_of_fire.jpg">
+          <div class="flex-1 flex flex-col gap-gutter-xs">
+            <h2 class="font-label text-label-lg text-light-primary">Wings of Fire</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">A.P.J. Abdul Kalam · English</p>
+            <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">978-8173711466</p>
+            <div class="pt-gutter-xs">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+                Borrowed · Due 24-12-2026
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-drawer" data-component-id="modal-drawer" data-component-type="modal" data-component-variant="drawer" aria-labelledby="m-drawer-title" class="m-0 h-full max-h-screen w-[280px] bg-light-primary text-light-on-primary p-0 backdrop:bg-light-scrim/60">
+    <header class="flex items-center justify-between px-gutter-md py-gutter-md border-b border-light-primary-container">
+      <h2 id="m-drawer-title" class="font-title text-title-lg text-light-on-primary">AccessLib India</h2>
+      <button type="button" id="m-close-drawer-btn" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+    <nav aria-label="Mobile menu" class="p-gutter-md flex flex-col gap-gutter-xs">
+      <a href="#overview" class="flex items-center min-h-[44px] px-gutter-md rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">Dashboard</a>
+      <a href="#books" class="flex items-center min-h-[44px] px-gutter-md rounded text-light-on-primary-container font-label text-label-lg">Books</a>
+      <a href="#students" class="flex items-center min-h-[44px] px-gutter-md rounded text-light-on-primary-container font-label text-label-lg">Students</a>
+      <a href="#borrowing" class="flex items-center min-h-[44px] px-gutter-md rounded text-light-on-primary-container font-label text-label-lg">Borrowing Records</a>
+      <a href="#returns" class="flex items-center min-h-[44px] px-gutter-md rounded text-light-on-primary-container font-label text-label-lg">Returns</a>
+      <a href="#reports" class="flex items-center min-h-[44px] px-gutter-md rounded text-light-on-primary-container font-label text-label-lg">Reports</a>
+      <a href="#settings" class="flex items-center min-h-[44px] px-gutter-md rounded text-light-on-primary-container font-label text-label-lg">Settings</a>
+    </nav>
+  </dialog>
+
+  <script>
+    (function () {
+      const tabs = Array.from(document.querySelectorAll('.m-tab'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          tabs.forEach((t) => {
+            const sel = t === tab;
+            t.setAttribute('aria-selected', String(sel));
+            t.setAttribute('tabindex', sel ? '0' : '-1');
+            t.classList.toggle('bg-light-secondary', sel);
+            t.classList.toggle('text-light-on-secondary', sel);
+            t.classList.toggle('text-light-on-surface-variant', !sel);
+          });
+          panels.forEach((p) => { p.hidden = p.id !== tab.getAttribute('aria-controls'); });
+        });
+      });
+
+      const drawer = document.getElementById('mobile-nav-drawer');
+      const openBtn = document.getElementById('m-open-drawer-btn');
+      openBtn.addEventListener('click', () => { drawer.showModal(); openBtn.setAttribute('aria-expanded', 'true'); });
+      document.getElementById('m-close-drawer-btn').addEventListener('click', () => { drawer.close(); openBtn.setAttribute('aria-expanded', 'false'); });
+    })();
+  </script>
+
+
+</body></html>

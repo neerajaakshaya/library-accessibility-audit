@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-focus-ring: #0056B3;
+  --color-success: #166534;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+  --color-warning: #92400E;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-light-primary: #0F2942;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #19324B;
+  --color-light-on-primary-container: #E9F1FF;
+  --color-light-secondary: #0056B3;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D7E2FF;
+  --color-light-on-secondary-container: #001A40;
+  --color-light-tertiary: #314863;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #E9F1FF;
+  --color-light-on-tertiary-container: #011D35;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #410002;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #191C1E;
+  --color-light-surface: #F7F9FB;
+  --color-light-surface-dim: #E0E3E5;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4F6;
+  --color-light-surface-container: #ECEEF0;
+  --color-light-surface-container-high: #E6E8EA;
+  --color-light-surface-container-highest: #E0E3E5;
+  --color-light-on-surface: #191C1E;
+  --color-light-surface-variant: #E0E2EA;
+  --color-light-on-surface-variant: #43474D;
+  --color-light-outline: #5B5F65;
+  --color-light-outline-variant: #C3C6CE;
+  --color-light-inverse-surface: #0F2942;
+  --color-light-inverse-on-surface: #FFFFFF;
+  --color-light-inverse-primary: #B0C9E8;
+
+  --color-dark-primary: #B0C9E8;
+  --color-dark-on-primary: #011D35;
+  --color-dark-primary-container: #19324B;
+  --color-dark-on-primary-container: #E9F1FF;
+  --color-dark-secondary: #ACC7FF;
+  --color-dark-on-secondary: #002F67;
+  --color-dark-secondary-container: #004491;
+  --color-dark-on-secondary-container: #D7E2FF;
+  --color-dark-tertiary: #95ADCC;
+  --color-dark-on-tertiary: #011D35;
+  --color-dark-tertiary-container: #314863;
+  --color-dark-on-tertiary-container: #E9F1FF;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #101415;
+  --color-dark-on-background: #E0E3E5;
+  --color-dark-surface: #101415;
+  --color-dark-surface-dim: #101415;
+  --color-dark-surface-bright: #272A2C;
+  --color-dark-surface-container-lowest: #0B0F10;
+  --color-dark-surface-container-low: #191C1E;
+  --color-dark-surface-container: #1D2022;
+  --color-dark-surface-container-high: #272A2C;
+  --color-dark-surface-container-highest: #323537;
+  --color-dark-on-surface: #E0E3E5;
+  --color-dark-surface-variant: #43474D;
+  --color-dark-on-surface-variant: #C3C6CE;
+  --color-dark-outline: #8D9198;
+  --color-dark-outline-variant: #43474D;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-label: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.large-print-mode {
+  font-size: 112.5%;
+}
+
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+dialog::backdrop {
+  background-color: rgba(15, 41, 66, 0.58);
+  backdrop-filter: blur(2px);
+}

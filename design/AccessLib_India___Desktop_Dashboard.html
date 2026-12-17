@@ -1,0 +1,879 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AccessLib India — Desktop Dashboard</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="30a9a24906628b60===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'focus-ring': '#0056B3',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#0F2942',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#19324B',
+        'light-on-primary-container': '#E9F1FF',
+        'light-secondary': '#0056B3',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E2FF',
+        'light-on-secondary-container': '#001A40',
+        'light-tertiary': '#314863',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E9F1FF',
+        'light-on-tertiary-container': '#011D35',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FB',
+        'light-surface-dim': '#E0E3E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F6',
+        'light-surface-container': '#ECEEF0',
+        'light-surface-container-high': '#E6E8EA',
+        'light-surface-container-highest': '#E0E3E5',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#5B5F65',
+        'light-outline-variant': '#C3C6CE',
+        'light-inverse-surface': '#0F2942',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#B0C9E8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B0C9E8',
+        'dark-on-primary': '#011D35',
+        'dark-primary-container': '#19324B',
+        'dark-on-primary-container': '#E9F1FF',
+        'dark-secondary': '#ACC7FF',
+        'dark-on-secondary': '#002F67',
+        'dark-secondary-container': '#004491',
+        'dark-on-secondary-container': '#D7E2FF',
+        'dark-tertiary': '#95ADCC',
+        'dark-on-tertiary': '#011D35',
+        'dark-tertiary-container': '#314863',
+        'dark-on-tertiary-container': '#E9F1FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101415',
+        'dark-on-background': '#E0E3E5',
+        'dark-surface': '#101415',
+        'dark-surface-dim': '#101415',
+        'dark-surface-bright': '#272A2C',
+        'dark-surface-container-lowest': '#0B0F10',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2C',
+        'dark-surface-container-highest': '#323537',
+        'dark-on-surface': '#E0E3E5',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C6CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E0E3E5',
+        'dark-inverse-on-surface': '#191C1E',
+        'dark-inverse-primary': '#0F2942',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-gutter-md focus:left-gutter-md focus:z-50 focus:px-gutter-md focus:py-gutter-sm focus:rounded focus:bg-light-primary focus:text-light-on-primary focus:font-label focus:text-label-lg focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-focus-ring">
+    Skip to main content
+  </a>
+
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- Persistent Desktop Sidebar -->
+    <aside aria-label="Primary navigation" class="w-[256px] shrink-0 bg-light-primary text-light-on-primary min-h-screen flex flex-col border-r border-light-primary-container">
+      <div class="px-gutter-lg py-gutter-lg border-b border-light-primary-container">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-[36px] h-[36px] rounded bg-light-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-light-on-secondary text-[22px]" aria-hidden="true">local_library</span>
+          </div>
+          <div>
+            <p class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">AccessLib India</p>
+            <p class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Inclusive LMS</p>
+          </div>
+        </div>
+      </div>
+
+      <nav aria-label="Library sections" class="flex-1 p-gutter-md flex flex-col gap-gutter-xs">
+        <a href="#overview" data-nav-target="overview" aria-current="page" class="nav-link flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+          <span data-design-text-token="label-lg">Dashboard</span>
+        </a>
+        <a href="#books" data-nav-target="books" class="nav-link flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+          <span data-design-text-token="label-lg">Books</span>
+        </a>
+        <a href="#students" data-nav-target="students" class="nav-link flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+          <span data-design-text-token="label-lg">Students</span>
+        </a>
+        <a href="#borrowing" data-nav-target="borrowing" class="nav-link flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">swap_horiz</span>
+          <span data-design-text-token="label-lg">Borrowing Records</span>
+        </a>
+        <a href="#borrowing" data-nav-target="borrowing" class="nav-link flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">assignment_return</span>
+          <span data-design-text-token="label-lg">Returns</span>
+        </a>
+        <a href="#overview" data-nav-target="overview" class="nav-link flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bar_chart</span>
+          <span data-design-text-token="label-lg">Reports</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm rounded text-light-on-primary-container hover:bg-light-primary-container hover:text-light-on-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+          <span data-design-text-token="label-lg">Settings</span>
+        </a>
+      </nav>
+
+      <div class="p-gutter-md border-t border-light-primary-container">
+        <div class="p-gutter-sm rounded bg-light-primary-container">
+          <p class="font-label text-label-sm text-light-on-primary" data-design-text-token="label-sm">Anna University Central Library</p>
+          <p class="font-body text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">WCAG 2.2 AA Verified</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 min-w-0 flex flex-col">
+      <!-- Top Header -->
+      <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="min-w-0">
+          <h1 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Library Management Dashboard</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">Academic Term 2026–27 · Accessible Campus Portal</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md">
+          <div class="relative">
+            <label for="global-search" class="sr-only">Search books, students, or ISBN</label>
+            <span class="material-symbols-outlined text-[20px] text-light-outline absolute left-gutter-md top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+            <input id="global-search" type="search" placeholder="Search title, roll no., or ISBN" class="min-h-[44px] w-[220px] pl-[44px] pr-gutter-md py-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:border-light-secondary focus:ring-2 focus:ring-focus-ring focus:outline-none">
+          </div>
+
+          <button type="button" id="open-add-book-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="shrink-0 whitespace-nowrap inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-lg">Add Book</span>
+          </button>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-md border-l border-light-outline-variant shrink-0">
+            <div class="w-[40px] h-[40px] rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-label text-label-lg" aria-hidden="true">KS</div>
+            <div>
+              <p class="font-label text-label-md text-light-primary whitespace-nowrap" data-design-text-token="label-md">Dr. Kavita Subramanian</p>
+              <p class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Chief Librarian</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main id="main-content" tabindex="-1" class="flex-1 p-gutter-xl flex flex-col gap-gutter-lg focus:outline-none">
+        <!-- Keyboard-Accessible Workspace Tabs -->
+        <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+          <div role="tablist" aria-label="Library management views" class="flex items-center gap-gutter-xs border-b border-light-outline-variant bg-light-surface-container-lowest px-gutter-md rounded-t-md border border-b-0">
+            <button role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" tabindex="0" class="workspace-tab inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-light-secondary text-light-secondary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">analytics</span>
+              <span data-design-text-token="label-lg">Overview</span>
+            </button>
+            <button role="tab" id="tab-books" aria-selected="false" aria-controls="panel-books" tabindex="-1" class="workspace-tab inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+              <span data-design-text-token="label-lg">Book Management</span>
+            </button>
+            <button role="tab" id="tab-students" aria-selected="false" aria-controls="panel-students" tabindex="-1" class="workspace-tab inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+              <span data-design-text-token="label-lg">Student Directory</span>
+            </button>
+            <button role="tab" id="tab-borrowing" aria-selected="false" aria-controls="panel-borrowing" tabindex="-1" class="workspace-tab inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-md py-gutter-sm border-b-2 border-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+              <span data-design-text-token="label-lg">Borrowing &amp; Fines (₹)</span>
+            </button>
+          </div>
+
+          <!-- PANEL 1: OVERVIEW -->
+          <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0" class="pt-gutter-lg flex flex-col gap-gutter-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+            <section aria-labelledby="kpi-heading">
+              <h2 id="kpi-heading" class="sr-only">Key Library Metrics</h2>
+              <div class="grid grid-cols-4 gap-gutter-md items-stretch">
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Books</h3>
+                    <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">menu_book</span>
+                  </header>
+                  <p class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">24,860</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">English, Hindi, Tamil &amp; Marathi</p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Registered Students</h3>
+                    <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">school</span>
+                  </header>
+                  <p class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">4,312</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">148 assistive-tech members</p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Books Borrowed</h3>
+                    <span class="material-symbols-outlined text-light-secondary text-[22px]" aria-hidden="true">swap_horiz</span>
+                  </header>
+                  <p class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">1,284</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Active 14-day circulation</p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-center justify-between gap-gutter-sm">
+                    <h3 class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Overdue Returns</h3>
+                    <span class="material-symbols-outlined text-light-error text-[22px]" aria-hidden="true">warning</span>
+                  </header>
+                  <p class="font-headline text-headline-lg text-light-error tabular-nums" data-design-text-token="headline-lg">18</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Total pending fines: ₹1,420</p>
+                </article>
+              </div>
+            </section>
+
+            <!-- Chart + Recent Activity -->
+            <div class="grid grid-cols-12 gap-gutter-lg items-start">
+              <!-- Monthly Borrowing Chart -->
+              <section aria-labelledby="chart-heading" class="col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <h2 id="chart-heading" class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Monthly Borrowing Chart</h2>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Jul–Dec 2026 circulation volume</p>
+                  </div>
+                  <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-[15px]" aria-hidden="true">trending_up</span>
+                    <span data-design-text-token="label-sm">+12% term</span>
+                  </span>
+                </header>
+
+                <div role="img" aria-label="Bar chart showing monthly books borrowed from July to December 2026: July 840, August 1120, September 1380, October 1210, November 1490, December 1284." class="pt-gutter-md">
+                  <div class="grid grid-cols-6 gap-gutter-sm items-end h-[200px] border-b border-light-outline-variant pb-gutter-sm">
+                    <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                      <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">840</span>
+                      <div class="w-full max-w-[36px] rounded-t bg-light-tertiary h-[52%]"></div>
+                    </div>
+                    <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                      <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">1,120</span>
+                      <div class="w-full max-w-[36px] rounded-t bg-light-tertiary h-[70%]"></div>
+                    </div>
+                    <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                      <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">1,380</span>
+                      <div class="w-full max-w-[36px] rounded-t bg-light-secondary h-[86%]"></div>
+                    </div>
+                    <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                      <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">1,210</span>
+                      <div class="w-full max-w-[36px] rounded-t bg-light-tertiary h-[76%]"></div>
+                    </div>
+                    <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                      <span class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">1,490</span>
+                      <div class="w-full max-w-[36px] rounded-t bg-light-primary h-[95%]"></div>
+                    </div>
+                    <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+                      <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">1,284</span>
+                      <div class="w-full max-w-[36px] rounded-t bg-light-secondary h-[80%]"></div>
+                    </div>
+                  </div>
+                  <div class="grid grid-cols-6 gap-gutter-sm pt-gutter-xs text-center">
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Jul</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Aug</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sep</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Oct</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Nov</span>
+                    <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Dec</span>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Recent Library Activity -->
+              <section aria-labelledby="activity-heading" class="col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-sm">
+                  <div>
+                    <h2 id="activity-heading" class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Recent Library Activity</h2>
+                    <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Latest circulation &amp; return transactions</p>
+                  </div>
+                </header>
+
+                <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="border border-light-outline-variant rounded overflow-x-auto">
+                  <table class="w-full text-left border-collapse">
+                    <caption class="sr-only">Recent library borrowing and return activity</caption>
+                    <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                      <tr>
+                        <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary"><span data-design-text-token="label-md">Student</span></th>
+                        <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary"><span data-design-text-token="label-md">Book Title</span></th>
+                        <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary"><span data-design-text-token="label-md">Date</span></th>
+                        <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary"><span data-design-text-token="label-md">Status</span></th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-light-outline-variant">
+                      <tr>
+                        <td class="px-gutter-md py-gutter-sm">
+                          <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Ananya Deshmukh</p>
+                          <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">2024CSE042</p>
+                        </td>
+                        <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Introduction to Algorithms</td>
+                        <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">17-12-2026</td>
+                        <td class="px-gutter-md py-gutter-sm">
+                          <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span>
+                            <span data-design-text-token="label-sm">Returned</span>
+                          </span>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="px-gutter-md py-gutter-sm">
+                          <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Rohan Kulkarni</p>
+                          <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">2023ECE118</p>
+                        </td>
+                        <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Wings of Fire</td>
+                        <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">16-12-2026</td>
+                        <td class="px-gutter-md py-gutter-sm">
+                          <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                            <span data-design-text-token="label-sm">Borrowed</span>
+                          </span>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td class="px-gutter-md py-gutter-sm">
+                          <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Karthik Balasubramanian</p>
+                          <p class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">2024MEC019</p>
+                        </td>
+                        <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Tirukkural (Bilingual Edition)</td>
+                        <td class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface tabular-nums" data-design-text-token="body-md">01-12-2026</td>
+                        <td class="px-gutter-md py-gutter-sm">
+                          <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm whitespace-nowrap">
+                            <span class="material-symbols-outlined text-[15px]" aria-hidden="true">warning</span>
+                            <span data-design-text-token="label-sm">Overdue · ₹120</span>
+                          </span>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            </div>
+          </div>
+
+          <!-- PANEL 2: BOOK MANAGEMENT -->
+          <div role="tabpanel" id="panel-books" aria-labelledby="tab-books" tabindex="0" hidden class="pt-gutter-lg flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+            <div class="flex items-center justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Book Catalog</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Manage print, Braille, and multilingual university holdings</p>
+              </div>
+              <button type="button" id="open-add-book-tab-btn" class="inline-flex items-center gap-gutter-sm min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+                <span data-design-text-token="label-lg">Add Book</span>
+              </button>
+            </div>
+
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <caption class="sr-only">Library Book Catalog with cover, title, author, ISBN, language, category, availability, and actions</caption>
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Book</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">ISBN</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Language</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Category</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Availability</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary text-right">Actions</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBakICZcqYbs18hFFi5vRYIJublT1e8oAKY8t-twUkFQNWraMN3GCjW1I69S7pKAY2tmQdMgelvAuZhMHjVJngcKma6ostQ0SakOeV2b36oC0yqqikovogGvmXCSw6HxyWs56GDSDJ42YQN0hycInZYLrILNvhS_8h1pdcOfeJmtxpYmTJvaeL4Mj_GuxZ3eWTzd2fjzM1889um1RTHCUXlf1TTG1qv_DwA9uGFVCVEzAMwZaJDIInnvQ" alt="Cover of Introduction to Algorithms" class="w-[40px] h-14 object-cover rounded-sm border border-light-outline-variant shrink-0" data-stitch-original-src="5311fb01161d8c23===../../images/book_algorithms.jpg">
+                        <div>
+                          <p class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Introduction to Algorithms</p>
+                          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Thomas H. Cormen</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">978-0262046305</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">English</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Computer Science</td>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span>
+                        <span>Available (4 copies)</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md text-right">
+                      <div class="inline-flex items-center gap-gutter-xs">
+                        <button type="button" data-edit-book="Introduction to Algorithms" aria-label="Edit Introduction to Algorithms" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-primary hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit</span>
+                        </button>
+                        <button type="button" data-delete-book="Introduction to Algorithms" aria-label="Delete Introduction to Algorithms" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-error hover:bg-light-error-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDK7BzBNnw5u2dh5rnPAnP421C9iL7OVvexviEnZ_AP7iVrpOnMd3nTnglyaEeu98tIsWbEg3BmQRRfrga6XPAmfK5Cy8oMxITzZYc4_JOrl7GqM09TbzflydxJo-PL7rD7apKaNTR3GdqIbqkMN4JyEHPZ4DTZTD5Lj7Sj6XOSyTsY2eyS9LtxkOsZq2Lphz7Plo91CbciqSBs8M3mH2G5W3pmnULa6ASTkks5nc3JLuJSgBQKaAbD8vPL0A" alt="Cover of Wings of Fire" class="w-[40px] h-14 object-cover rounded-sm border border-light-outline-variant shrink-0" data-stitch-original-src="ee681979fda330d8===../../images/book_wings_of_fire.jpg">
+                        <div>
+                          <p class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Wings of Fire</p>
+                          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">A.P.J. Abdul Kalam</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">978-8173711466</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">English</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Biography</td>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                        <span>Checked Out</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md text-right">
+                      <div class="inline-flex items-center gap-gutter-xs">
+                        <button type="button" data-edit-book="Wings of Fire" aria-label="Edit Wings of Fire" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-primary hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit</span>
+                        </button>
+                        <button type="button" data-delete-book="Wings of Fire" aria-label="Delete Wings of Fire" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-error hover:bg-light-error-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGYRjFPmm8v3rWEWyBoiAr-k17Uv03XKld4T3Y7Xi8qAAHiU7slv6-l2kKXxqNPQRZKAj6bhvMicbtJbLW8515sK1JzUcYvCSIYhNatHZGsv7XBhlWXkeN-QQ3w4HC4B0E4ew9sb_A9ElrGv0oRG_3Pgn2bH4ieR2DKvUskTvhpw7B-GxtpXtn9WcCgkDDD8rgu3xr8zC4O71u0XbqgKk8P8cJXc1w42eoxC04joTUWnGIdg" alt="Cover of Godan" class="w-[40px] h-14 object-cover rounded-sm border border-light-outline-variant shrink-0" data-stitch-original-src="7a5d1f93b175f445===../../images/book_godan.jpg">
+                        <div>
+                          <p class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Godan</p>
+                          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Munshi Premchand</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">978-8126700226</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Hindi</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Classic Literature</td>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span>
+                        <span>Available (2 copies)</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md text-right">
+                      <div class="inline-flex items-center gap-gutter-xs">
+                        <button type="button" data-edit-book="Godan" aria-label="Edit Godan" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-primary hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit</span>
+                        </button>
+                        <button type="button" data-delete-book="Godan" aria-label="Delete Godan" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-error hover:bg-light-error-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <div class="flex items-center gap-gutter-md">
+                        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAiu7haIpR4gug1L4rkvBdGM3X-Q9-ojIu82JYzMyBrjKnGjwLVWVunYBYWDR-2inkYOoorDpafDSiNGPUyRAo_2hxJTSl6OfRkrqM8nW-FkDeZucyiwnSO_Ewd3e1-YZr0z2PwOs64W9-c-m6iOYzZzlPt_2VP8c1j4A5TueKRLYuaAAp4mbcK7ZdqkvHSuMnmXIbS0ciaq05xuyuVNDT9eajFkYF_TgOIzxv-CvgnYw9Ot5gFN58" alt="Cover of Tirukkural Bilingual Edition" class="w-[40px] h-14 object-cover rounded-sm border border-light-outline-variant shrink-0" data-stitch-original-src="a1b95f420c7476c2===../../images/book_tamil_lit.jpg">
+                        <div>
+                          <p class="font-label text-label-lg text-light-primary" data-design-text-token="label-lg">Tirukkural (Bilingual Edition)</p>
+                          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Thiruvalluvar</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">978-8172540890</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Tamil</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Classical Literature</td>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">warning</span>
+                        <span>Overdue Return</span>
+                      </span>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md text-right">
+                      <div class="inline-flex items-center gap-gutter-xs">
+                        <button type="button" data-edit-book="Tirukkural (Bilingual Edition)" aria-label="Edit Tirukkural Bilingual Edition" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-primary hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit</span>
+                        </button>
+                        <button type="button" data-delete-book="Tirukkural (Bilingual Edition)" aria-label="Delete Tirukkural Bilingual Edition" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded border border-light-outline-variant text-light-error hover:bg-light-error-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+                          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PANEL 3: STUDENT DIRECTORY -->
+          <div role="tabpanel" id="panel-students" aria-labelledby="tab-students" tabindex="0" hidden class="pt-gutter-lg flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+            <div>
+              <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Student Directory</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Registered undergraduate and postgraduate library members</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <caption class="sr-only">Registered Indian college students with roll numbers, departments, years, and contact details</caption>
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Student Name</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Roll Number</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Department</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Year</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Contact Details</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md font-label text-label-lg text-light-primary">Ananya Deshmukh</td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">2024CSE042</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Computer Science &amp; Engg.</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">3rd Year</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface tabular-nums">+91 98401 23456</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md font-label text-label-lg text-light-primary">Rohan Kulkarni</td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">2023ECE118</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Electronics &amp; Comm.</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">4th Year</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface tabular-nums">+91 98204 51120</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md font-label text-label-lg text-light-primary">Karthik Balasubramanian</td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">2024MEC019</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Mechanical Engg.</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">3rd Year</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface tabular-nums">+91 94440 87612</td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md font-label text-label-lg text-light-primary">Priya Nair</td>
+                    <td class="px-gutter-md py-gutter-md font-mono text-mono-md text-light-on-surface-variant tabular-nums">2025BIO087</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">Biotechnology</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface">2nd Year</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface tabular-nums">+91 99402 65431</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- PANEL 4: BORROWING & FINES -->
+          <div role="tabpanel" id="panel-borrowing" aria-labelledby="tab-borrowing" tabindex="0" hidden class="pt-gutter-lg flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+            <div>
+              <h2 class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Borrowing &amp; Return Records</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Track issue dates, due dates (DD-MM-YYYY), and overdue fines in ₹</p>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <caption class="sr-only">Borrowing records with issue date, due date, return date, fine in rupees, and borrowing status</caption>
+                <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Student &amp; Book</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Issue Date</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Due Date</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Return Date</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Fine (₹)</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-primary">Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <p class="font-label text-label-md text-light-primary">Ananya Deshmukh</p>
+                      <p class="font-body text-body-md text-light-on-surface-variant">Introduction to Algorithms</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">03-12-2026</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">17-12-2026</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">17-12-2026</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">₹0.00</td>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">check_circle</span>
+                        <span>Returned</span>
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <p class="font-label text-label-md text-light-primary">Rohan Kulkarni</p>
+                      <p class="font-body text-body-md text-light-on-surface-variant">Wings of Fire</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">10-12-2026</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">24-12-2026</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant">Pending</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">₹0.00</td>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">schedule</span>
+                        <span>Borrowed</span>
+                      </span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="px-gutter-md py-gutter-md">
+                      <p class="font-label text-label-md text-light-primary">Karthik Balasubramanian</p>
+                      <p class="font-body text-body-md text-light-on-surface-variant">Tirukkural (Bilingual Edition)</p>
+                    </td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">17-11-2026</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md tabular-nums">01-12-2026</td>
+                    <td class="px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface-variant">Pending</td>
+                    <td class="px-gutter-md py-gutter-md font-label text-label-md text-light-error tabular-nums">₹120.00</td>
+                    <td class="px-gutter-md py-gutter-md">
+                      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">warning</span>
+                        <span>Overdue</span>
+                      </span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Accessible Add / Edit Book Modal -->
+  <dialog id="book-dialog" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="book-dialog-title" aria-describedby="book-dialog-desc" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-0 max-w-lg w-full text-light-on-surface backdrop:bg-light-scrim/60">
+    <form id="book-form" novalidate>
+      <header class="flex items-start justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+        <div>
+          <h2 id="book-dialog-title" class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Add New Book</h2>
+          <p id="book-dialog-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">All fields marked with * are required.</p>
+        </div>
+        <button type="button" id="close-book-dialog-btn" aria-label="Close Add Book dialog" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded text-light-on-surface-variant hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="book-title-input" class="font-label text-label-md text-light-on-surface">Book title <span class="text-light-error" aria-hidden="true">*</span></label>
+          <input id="book-title-input" type="text" required placeholder="e.g., Operating System Concepts" aria-describedby="book-title-error" class="min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-focus-ring focus:outline-none">
+          <span id="book-title-error" role="alert" hidden class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-error">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+            Please enter the book title as printed on the cover.
+          </span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="book-isbn-input" class="font-label text-label-md text-light-on-surface">ISBN-13 <span class="text-light-error" aria-hidden="true">*</span></label>
+          <input id="book-isbn-input" type="text" required placeholder="e.g., 978-0262046305" aria-describedby="book-isbn-hint book-isbn-error" class="min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md focus:border-light-secondary focus:ring-2 focus:ring-focus-ring focus:outline-none">
+          <span id="book-isbn-hint" class="font-body text-label-sm text-light-on-surface-variant">Include 13 digits (hyphens optional).</span>
+          <span id="book-isbn-error" role="alert" hidden class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-error">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">error</span>
+            Enter a valid 13-digit ISBN (e.g., 978-0262046305).
+          </span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="book-lang-select" class="font-label text-label-md text-light-on-surface">Language</label>
+            <select id="book-lang-select" class="min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-focus-ring focus:outline-none">
+              <option>English</option>
+              <option>Hindi</option>
+              <option>Tamil</option>
+              <option>Marathi</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="book-cat-select" class="font-label text-label-md text-light-on-surface">Category</label>
+            <select id="book-cat-select" class="min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-2 focus:ring-focus-ring focus:outline-none">
+              <option>Computer Science</option>
+              <option>Biography</option>
+              <option>Classic Literature</option>
+              <option>Engineering</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <footer class="flex items-center justify-end gap-gutter-sm px-gutter-lg py-gutter-md border-t border-light-outline-variant bg-light-surface-container-low">
+        <button type="button" id="cancel-book-dialog-btn" class="inline-flex items-center justify-center min-h-[44px] px-gutter-md py-gutter-sm rounded border border-light-outline bg-light-surface-container-lowest text-light-primary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+          <span data-design-text-token="label-lg">Cancel</span>
+        </button>
+        <button type="submit" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm rounded bg-light-secondary text-light-on-secondary font-label text-label-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus-ring">
+          <span data-design-text-token="label-lg">Save Book</span>
+        </button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script>
+    (function () {
+      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+      const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+
+      function activateTab(tab) {
+        tabs.forEach((t) => {
+          const selected = t === tab;
+          t.setAttribute('aria-selected', String(selected));
+          t.setAttribute('tabindex', selected ? '0' : '-1');
+          t.classList.toggle('border-light-secondary', selected);
+          t.classList.toggle('text-light-secondary', selected);
+          t.classList.toggle('border-transparent', !selected);
+          t.classList.toggle('text-light-on-surface-variant', !selected);
+        });
+        panels.forEach((p) => {
+          p.hidden = p.id !== tab.getAttribute('aria-controls');
+        });
+      }
+
+      tabs.forEach((tab, idx) => {
+        tab.addEventListener('click', () => activateTab(tab));
+        tab.addEventListener('keydown', (e) => {
+          let nextIdx = null;
+          if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+          else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+          else if (e.key === 'Home') nextIdx = 0;
+          else if (e.key === 'End') nextIdx = tabs.length - 1;
+          if (nextIdx !== null) {
+            e.preventDefault();
+            tabs[nextIdx].focus();
+            activateTab(tabs[nextIdx]);
+          }
+        });
+      });
+
+      document.querySelectorAll('.nav-link').forEach((link) => {
+        link.addEventListener('click', (e) => {
+          const target = link.getAttribute('data-nav-target');
+          const tab = document.getElementById('tab-' + target);
+          if (tab) {
+            e.preventDefault();
+            activateTab(tab);
+          }
+        });
+      });
+
+      const dialog = document.getElementById('book-dialog');
+      const form = document.getElementById('book-form');
+      const titleInput = document.getElementById('book-title-input');
+      const isbnInput = document.getElementById('book-isbn-input');
+      const titleErr = document.getElementById('book-title-error');
+      const isbnErr = document.getElementById('book-isbn-error');
+      const dialogTitle = document.getElementById('book-dialog-title');
+
+      function openDialog(mode, bookName) {
+        dialogTitle.textContent = mode === 'edit' ? 'Edit Book: ' + bookName : 'Add New Book';
+        titleInput.value = mode === 'edit' ? bookName : '';
+        titleErr.hidden = true;
+        isbnErr.hidden = true;
+        dialog.showModal();
+      }
+
+      document.getElementById('open-add-book-btn').addEventListener('click', () => openDialog('add'));
+      document.getElementById('open-add-book-tab-btn').addEventListener('click', () => openDialog('add'));
+      document.querySelectorAll('[data-edit-book]').forEach((btn) => {
+        btn.addEventListener('click', () => openDialog('edit', btn.getAttribute('data-edit-book')));
+      });
+      document.getElementById('close-book-dialog-btn').addEventListener('click', () => dialog.close());
+      document.getElementById('cancel-book-dialog-btn').addEventListener('click', () => dialog.close());
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const titleValid = titleInput.value.trim().length > 0;
+        const digits = isbnInput.value.replace(/[^0-9]/g, '');
+        const isbnValid = digits.length === 13;
+        titleErr.hidden = titleValid;
+        titleInput.setAttribute('aria-invalid', String(!titleValid));
+        isbnErr.hidden = isbnValid;
+        isbnInput.setAttribute('aria-invalid', String(!isbnValid));
+        if (titleValid && isbnValid) dialog.close();
+      });
+    })();
+  </script>
+
+
+</body></html>
